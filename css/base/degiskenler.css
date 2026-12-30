@@ -1,14 +1,14 @@
 /* Kendi projende önce bu renkleri değiştir. */
 :root {
-  --ana: #17513f;
-  --ana-koyu: #0e3a2c;
-  --vurgu: #f2b632;
-  --vurgu-koyu: #dda01a;
-  --sicak: #c8471b;
-  --acik: #e6f0ea;
+  --ana: #8a9a7b;
+  --ana-koyu: #3e2f26;
+  --vurgu: #d4a24c;
+  --vurgu-koyu: #B8872F;
+  --sicak: #A64B35;
+  --acik: #F4ECD8;
   --yazi: #16211d;
 
-  --bs-body-font-family: "Manrope", sans-serif;
+  font-family: Georgia, 'Times New Roman', Times, serif;
   --bs-body-color: var(--yazi);
   --bs-link-color-rgb: 23, 81, 63;
   --bs-border-radius: 0.6rem;
