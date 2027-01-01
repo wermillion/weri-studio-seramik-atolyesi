@@ -3,3 +3,32 @@
     background-color: var(--vurgu);
     color: var(--ana-koyu);
 }
+
+.kategori-karti{
+    display: block;
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.kategori-karti img{
+    width:100%;
+    height: 450px;
+    object-fit: cover;
+    transition: transform 0.3s;
+    border-radius: 12px;
+}
+
+.kategori-karti:hover img{
+    transform: scale(1.09);
+}
+
+.kategori-karti span{
+    position: absolute;
+    left:12px;
+    right: 12px;
+    bottom:12px;
+    background-color: var(--acik);
+    color: var(--yazi);
+    border-radius: 10px;
+}
