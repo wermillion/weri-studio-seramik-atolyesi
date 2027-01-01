@@ -1,1 +1,5 @@
 /* Avantajlar ve kategoriler: haftanın görevi */
+.avantajlar{
+    background-color: var(--vurgu);
+    color: var(--ana-koyu);
+}
